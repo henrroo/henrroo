@@ -18,15 +18,42 @@ $ curl https://henrro.com/api/stack
 - **Orus** (team project): an AI customer service platform for WhatsApp. I'm the main contributor to its Java 21 API.
 - **[Ledra](https://ledraapp.co/)** (my own app): personal finance for iPhone and Android, with an AI assistant. Kotlin Multiplatform and Compose.
 
-### What I use
+### Stack
 
-| | |
-| --- | --- |
-| **Backend** | Java, Spring Boot, WebFlux, gRPC, NestJS |
-| **AI** | Agents, tool calling, structured outputs, evaluation, Claude, Gemini |
-| **Events and data** | Kafka, Temporal, PostgreSQL, MySQL, DynamoDB |
-| **Cloud** | AWS, Kubernetes, Docker, GitHub Actions, Datadog |
-| **Interface** | React, Next.js, TypeScript, Compose |
+**Backend**<br>
+<img alt="Java" src="https://img.shields.io/badge/Java-dd1f0b?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-dd1f0b?style=for-the-badge&logo=springboot&logoColor=white" />
+<img alt="gRPC" src="https://img.shields.io/badge/gRPC-1e1919?style=for-the-badge" />
+<img alt="NestJS" src="https://img.shields.io/badge/NestJS-1e1919?style=for-the-badge&logo=nestjs&logoColor=E0234E" />
+
+**AI**<br>
+<img alt="AI agents" src="https://img.shields.io/badge/AI%20agents-dd1f0b?style=for-the-badge" />
+<img alt="Claude" src="https://img.shields.io/badge/Claude-1e1919?style=for-the-badge&logo=claude&logoColor=D97757" />
+<img alt="Gemini" src="https://img.shields.io/badge/Gemini-1e1919?style=for-the-badge&logo=googlegemini&logoColor=8E75F0" />
+
+**Events and data**<br>
+<img alt="Kafka" src="https://img.shields.io/badge/Kafka-1e1919?style=for-the-badge&logo=apachekafka&logoColor=white" />
+<img alt="Temporal" src="https://img.shields.io/badge/Temporal-1e1919?style=for-the-badge&logo=temporal&logoColor=white" />
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1e1919?style=for-the-badge&logo=postgresql&logoColor=6FA3D8" />
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-1e1919?style=for-the-badge&logo=mysql&logoColor=6FA3D8" />
+<img alt="DynamoDB" src="https://img.shields.io/badge/DynamoDB-1e1919?style=for-the-badge" />
+
+**Cloud**<br>
+<img alt="AWS" src="https://img.shields.io/badge/AWS-1e1919?style=for-the-badge" />
+<img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-1e1919?style=for-the-badge&logo=kubernetes&logoColor=6C95F0" />
+<img alt="Docker" src="https://img.shields.io/badge/Docker-1e1919?style=for-the-badge&logo=docker&logoColor=2496ED" />
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-1e1919?style=for-the-badge&logo=githubactions&logoColor=2088FF" />
+<img alt="Datadog" src="https://img.shields.io/badge/Datadog-1e1919?style=for-the-badge&logo=datadog&logoColor=A97BE0" />
+
+**Interface**<br>
+<img alt="React" src="https://img.shields.io/badge/React-1e1919?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-1e1919?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1e1919?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-1e1919?style=for-the-badge&logo=kotlin&logoColor=A97BFF" />
+
+### Activity
+
+<img alt="My GitHub contributions and streaks" src="https://streak-stats.demolab.com?user=henrroo&background=0C0A0A&border=1E1919&ring=DD1F0B&fire=FF7417&stroke=4A4242&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFB52E&sideLabels=FFFFFF&dates=BDB0AA" />
 
 ### Off the clock
 
