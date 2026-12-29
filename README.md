@@ -1,6 +1,8 @@
 <a href="https://henrro.com/en/"><img src="https://henrro.com/og-en.png" alt="Henry Martinez, full-stack engineer: Java, Spring and AI agents" /></a>
 
-I'm a full-stack engineer from Villavicencio, Colombia. More server than screen: I build APIs and services in Java, connect them to AI agents, and make the interface too. 5+ years in fintech, banking and entertainment.
+**Behind every AI agent, there's a backend. I build both.**
+
+I'm a full-stack engineer from Villavicencio, Colombia. I make APIs and services in Java, connect them to AI agents, and do the interface too. 5+ years in fintech, banking and entertainment.
 
 I'm looking for a remote team. **[henrro.com](https://henrro.com/en/)** · [LinkedIn](https://www.linkedin.com/in/henrroo) · [LeetCode](https://leetcode.com/u/henrro/) · [Contact](https://henrro.com/en/#contact)
 
