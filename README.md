@@ -17,7 +17,7 @@ $ curl https://henrro.com/api/stack
 - **Bitso**: secure endpoints that let a Slack AI agent automate cybersecurity permissions, and Java and Spring services over gRPC.
 - **HBO Max, Citi Banamex and Banco Azteca**, through Wizeline: reactive microservices with WebFlux and Kafka, and a Java 8 to 17 migration.
 - **Banco Santander**, through Fit Ideas: a payment hub with Java 17 and Spring Batch.
-- **Orus** (team project): an AI customer service platform for WhatsApp. I'm the main contributor to its Java 21 API.
+- **Orus** (team project, now closed): an AI customer service platform for WhatsApp. I was the main contributor to its Java 21 API.
 - **[Ledra](https://ledraapp.co/)** (my own app): personal finance for iPhone and Android, with an AI assistant. Kotlin Multiplatform and Compose.
 
 ### Stack
